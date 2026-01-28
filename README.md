@@ -1,2 +1,2 @@
 # pytorch-pytorch-fundamentals
-Fundamental pytorch operation don with Google Colaboratory on Nvidia GPU
+Fundamental pytorch operation done with Google Colaboratory on Nvidia GPU
